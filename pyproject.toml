@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "no-account-check"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved Norwegian account number with modulus 11."
+keywords = ["norwegian", "account-number", "modulus-11", "check-digit", "kontonummer", "bank-account"]
+dependencies = []
+
+[project.scripts]
+no-account-check = "no_account_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/no-account-check"
+Repository = "https://github.com/bde-labs/no-account-check"
+Issues = "https://github.com/bde-labs/no-account-check/issues"
+
+[tool.setuptools]
+packages = ["no_account_check"]
